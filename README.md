@@ -1,6 +1,6 @@
 # TCP_server
 
-A small multithreaded TCP server library in C++20, with an echo server, a load
+A small multithreaded TCP server library with an echo server, a load
 generator and a GoogleTest suite. Runs on Windows (Winsock) and POSIX
 (Linux/macOS) from the same source.
 
